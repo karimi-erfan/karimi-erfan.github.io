@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="Cohen kappa with 95 percent bootstrap confidence intervals">
+<defs>
+  <style type="text/css">
+    text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-size: 12px; fill: #475569; }
+    .label { font-size: 13px; font-weight: 600; fill: #0f172a; }
+    .sublabel { font-size: 11px; fill: #64748b; }
+    .tick { font-size: 11px; fill: #475569; }
+    .band-label { font-size: 10px; font-weight: 600; fill: #64748b; }
+    .stat { font-size: 12px; font-weight: 700; fill: #0f172a; }
+    .footnote { font-size: 10.5px; fill: #64748b; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="819" height="319" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="28" y="34" class="title">Figure 1. Inter-Rater and Classifier Reliability (Cohen's κ, 95% Bootstrap CI)</text>
+<text x="28" y="53" class="subtitle">Main blind-coded evaluation sample (N = 340 reviews; 2,000 percentile bootstrap resamples, seed = 42)</text>
+<rect x="235.0" y="76" width="103.8" height="156" fill="#f8fafc"/>
+<text x="286.9" y="68" text-anchor="middle" class="band-label">Fair</text>
+<rect x="338.8" y="76" width="103.8" height="156" fill="#fefce8"/>
+<text x="390.6" y="68" text-anchor="middle" class="band-label">Moderate</text>
+<rect x="442.5" y="76" width="103.8" height="156" fill="#f0fdf4"/>
+<text x="494.4" y="68" text-anchor="middle" class="band-label">Substantial</text>
+<rect x="546.2" y="76" width="103.8" height="156" fill="#ecfeff"/>
+<text x="598.1" y="68" text-anchor="middle" class="band-label">Almost Perfect</text>
+<line x1="235.0" y1="76" x2="235.0" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="235.0" y="250" text-anchor="middle" class="tick">0.2</text>
+<line x1="286.9" y1="76" x2="286.9" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="286.9" y="250" text-anchor="middle" class="tick">0.3</text>
+<line x1="338.8" y1="76" x2="338.8" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="338.8" y="250" text-anchor="middle" class="tick">0.4</text>
+<line x1="390.6" y1="76" x2="390.6" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="390.6" y="250" text-anchor="middle" class="tick">0.5</text>
+<line x1="442.5" y1="76" x2="442.5" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="442.5" y="250" text-anchor="middle" class="tick">0.6</text>
+<line x1="494.4" y1="76" x2="494.4" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="494.4" y="250" text-anchor="middle" class="tick">0.7</text>
+<line x1="546.2" y1="76" x2="546.2" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="546.2" y="250" text-anchor="middle" class="tick">0.8</text>
+<line x1="598.1" y1="76" x2="598.1" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="598.1" y="250" text-anchor="middle" class="tick">0.9</text>
+<line x1="650.0" y1="76" x2="650.0" y2="232" stroke="#e2e8f0" stroke-width="1"/>
+<text x="650.0" y="250" text-anchor="middle" class="tick">1.0</text>
+<rect x="235" y="76" width="415" height="156" fill="none" stroke="#cbd5e1"/>
+<text x="442.5" y="270" text-anchor="middle" class="sublabel">Cohen's κ (Landis &amp; Koch, 1977 benchmarks)</text>
+<text x="220" y="102" text-anchor="end" class="label">Zero-Shot GenAI (Run 1)</text>
+<text x="220" y="117" text-anchor="end" class="sublabel">vs. Human Consensus</text>
+<line x1="489.2" y1="104" x2="587.8" y2="104" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="489.2" y1="97" x2="489.2" y2="111" stroke="#0f766e" stroke-width="2"/>
+<line x1="587.8" y1="97" x2="587.8" y2="111" stroke="#0f766e" stroke-width="2"/>
+<circle cx="541.1" cy="104" r="6.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+<text x="668" y="108" class="stat">0.79  <tspan class="sublabel">[0.69, 0.88]</tspan></text>
+<text x="220" y="152" text-anchor="end" class="label">Human Inter-Coder</text>
+<text x="220" y="167" text-anchor="end" class="sublabel">Coder 1 vs. Coder 2 (blind)</text>
+<line x1="432.1" y1="154" x2="541.1" y2="154" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="432.1" y1="147" x2="432.1" y2="161" stroke="#1d4ed8" stroke-width="2"/>
+<line x1="541.1" y1="147" x2="541.1" y2="161" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="489.2" cy="154" r="6.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
+<text x="668" y="158" class="stat">0.69  <tspan class="sublabel">[0.58, 0.79]</tspan></text>
+<text x="220" y="202" text-anchor="end" class="label">Legacy Keyword NLP</text>
+<text x="220" y="217" text-anchor="end" class="sublabel">vs. Human Consensus</text>
+<line x1="297.2" y1="204" x2="452.9" y2="204" stroke="#b91c1c" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="297.2" y1="197" x2="297.2" y2="211" stroke="#b91c1c" stroke-width="2"/>
+<line x1="452.9" y1="197" x2="452.9" y2="211" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="380.2" cy="204" r="6.5" fill="#b91c1c" stroke="#ffffff" stroke-width="2"/>
+<text x="668" y="208" class="stat">0.48  <tspan class="sublabel">[0.32, 0.62]</tspan></text>
+<text x="28" y="294" class="footnote">Note: GenAI CI [0.69, 0.88] overlaps Human Inter-Coder CI [0.58, 0.79] (comparable reliability), and sits cleanly above Legacy NLP [0.32, 0.62].</text>
+</svg>
