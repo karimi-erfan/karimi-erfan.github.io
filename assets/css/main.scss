@@ -1,0 +1,42 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules used across al-folio partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure design tokens BEFORE loading partials */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default: "930px" }}
+);
+
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* Custom academic slate-blue theme palette (matches og_card & project cards) */
+:root {
+  --global-theme-color: #1e4e79;
+  --global-hover-color: #143654;
+  --global-code-bg-color: rgba(30, 78, 121, 0.06);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #5fa8d3;
+  --global-hover-color: #82bee0;
+}
