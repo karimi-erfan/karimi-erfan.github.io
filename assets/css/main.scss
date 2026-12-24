@@ -29,14 +29,14 @@
 @use "teachings";
 @use "typograms";
 
-/* Custom academic slate-blue theme palette (matches og_card & project cards) */
+/* Custom academic link blue palette (high distinction from body text, harmonized with cards & figures) */
 :root {
-  --global-theme-color: #1e4e79;
-  --global-hover-color: #143654;
-  --global-code-bg-color: rgba(30, 78, 121, 0.06);
+  --global-theme-color: #0969da;
+  --global-hover-color: #054da7;
+  --global-code-bg-color: rgba(9, 105, 218, 0.06);
 }
 
 html[data-theme="dark"] {
-  --global-theme-color: #5fa8d3;
-  --global-hover-color: #82bee0;
+  --global-theme-color: #4da6ff;
+  --global-hover-color: #7cc0ff;
 }
