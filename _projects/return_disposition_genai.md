@@ -8,17 +8,18 @@ category: research
 related_publications: false
 ---
 
-Companion replication package and empirical evaluation for my MSc thesis at the University of Rome "Tor Vergata" (School of Economics, Oct 2026; Supervisor: Prof. Corrado Cerruti). A peer-reviewed manuscript based on these findings is in preparation.
+Companion replication package and empirical evaluation for my MSc thesis at the [University of Rome "Tor Vergata"](https://economia.uniroma2.it/master-science/ba) ([School of Economics](https://economia.uniroma2.it/en/), Oct 2026; Supervisor: [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado), [ORCID](https://orcid.org/0000-0002-7751-4101)). A peer-reviewed manuscript based on these findings is in preparation.
 
-- **Repository (MIT License):** [github.com/karimi-erfan/ecommerce-return-disposition-genai](https://github.com/karimi-erfan/ecommerce-return-disposition-genai)
+- **Repository ([MIT License](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/LICENSE)):** [github.com/karimi-erfan/ecommerce-return-disposition-genai](https://github.com/karimi-erfan/ecommerce-return-disposition-genai)
 - **Interactive Notebook:** [Run in Google Colab](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)
+- **Prompt & Citation:** [Verbatim system prompt](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/prompts/system_prompt.txt) &middot; [`CITATION.cff`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff)
 - **Automated Verification:** [GitHub Actions CI (Python 3.10–3.12 + Ruff)](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions)
 
 ## Research Design
 
 Reverse-logistics studies usually model product return disposition from structured reason codes after warehouse arrival. Voice-of-Customer (VoC) text mining focuses on sentiment and churn instead. This thesis tests whether a general-purpose large language model used zero-shot (**OpenAI GPT-6 Luna**, stateless API calls, `high` reasoning effort) can predict the physical condition of returned apparel (`Resellable`, `Minor Damage`, or `Severe Damage`) directly from free-text reviews.
 
-Across 23,486 rows (22,641 non-empty reviews) in the *Women's E-Commerce Clothing Reviews* dataset (Kaggle; Nicapotato, 2018), 360 reviews were labeled under a three-stage blind protocol: 20 calibration reviews to lock two tie-breaking rules (excluded from Chapter 4 metrics), followed by 340 main-sample reviews coded independently by two raters blind to star ratings and recommendation flags.
+Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothing Reviews* dataset (Kaggle; Nicapotato, 2018)](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews), 360 reviews were labeled under a three-stage blind protocol: 20 calibration reviews to lock two tie-breaking rules (excluded from Chapter 4 metrics), followed by 340 main-sample reviews coded independently by two raters blind to star ratings and recommendation flags.
 
 ## Headline Empirical Results (N = 340 Main Set)
 
@@ -28,7 +29,7 @@ Across 23,486 rows (22,641 non-empty reviews) in the *Women's E-Commerce Clothin
 | **Human Coders (pre-disc.)** | **0.69** | `[0.58, 0.79]` | — | — |
 | **Legacy Keyword NLP** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50%)** | **$238.50** |
 
-Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under Optoro benchmarks ($50 item, 26.5% repeat-return probability), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
+Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under [Optoro](https://blueyonder.com/optoro) benchmarks ($50 item, 26.5% repeat-return probability), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
 
 <div class="row mt-3">
   <div class="col-sm-12 mt-3 mt-md-0">

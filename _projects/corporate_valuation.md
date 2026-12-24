@@ -8,7 +8,7 @@ category: coursework
 ---
 
 - **Course:** Entrepreneurial Finance (Grade: **30/30 cum laude**)
-- **Institution:** University of Rome "Tor Vergata", School of Economics
+- **Programme:** [MSc in Business Administration](https://economia.uniroma2.it/master-science/ba), [University of Rome "Tor Vergata", School of Economics](https://economia.uniroma2.it/en/)
 - **Year:** 2024
 
 ## Overview
@@ -17,4 +17,4 @@ This project analyzed a firm's full financial statements (income statement, bala
 
 ## Relevance to My Research Agenda
 
-Understanding firm-level unit economics, cash-flow constraints, and working-capital effects underpins the cost-sensitive Predictive Disposition Value (PDV) model and B2B SaaS pricing analysis in my MSc thesis.
+Understanding firm-level unit economics, cash-flow constraints, and working-capital effects underpins the cost-sensitive Predictive Disposition Value (PDV) model and B2B SaaS pricing analysis in my [MSc thesis](/projects/return_disposition_genai/). See my [CV](/cv/) for full coursework details.

@@ -21,6 +21,7 @@ cv:
   sections:
     Education:
       - institution: University of Rome "Tor Vergata" (School of Economics)
+        url: "https://economia.uniroma2.it/master-science/ba"
         location: Rome, Italy
         area: "Business Administration (Curriculum: Management)"
         studyType: MSc
@@ -29,10 +30,11 @@ cv:
         score: "110/110 (Weighted Exam GPA: 28.21/30; 120 ECTS)"
         highlights:
           - "100% English-taught and defended."
-          - "Experimental Thesis: Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP (Supervisor: Prof. Corrado Cerruti)."
+          - "Experimental Thesis: [Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP](/projects/return_disposition_genai/) (Supervisor: [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado), [ORCID](https://orcid.org/0000-0002-7751-4101))."
           - "Selected Coursework: Business Analytics (30/30 cum laude), Entrepreneurial Finance (30/30 cum laude), Economic Choice Modelling (30/30), Regulation & Competition Policies (30/30), International Marketing (30/30), Organisational Dynamics (30/30), Marketing Analytics (29/30), Project Management (29/30), ERP with SAP S/4HANA (Pass)."
 
       - institution: University of Tehran (Faculty of Management)
+        url: "https://ut.ac.ir/en"
         location: Tehran, Iran
         area: Business Administration (State-Funded Scholarship)
         studyType: BSc
@@ -44,7 +46,7 @@ cv:
           - "Selected Coursework: Management Information Systems (20/20), System Analysis & Design (20/20), Marketing & Market Management (20/20), Financial Management 2 (20/20), Operations Research 2 (19/20), Statistics & Probability 1 (19/20), Research Methods in Management (19/20)."
 
     Research & Working Papers:
-      - bullet: "**Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP** (2025–Oct 2026) — Experimental MSc Thesis, University of Rome \"Tor Vergata\" (Supervisor: Prof. Corrado Cerruti). Working paper in preparation. [Replication repository](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) | [Google Colab walkthrough](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)."
+      - bullet: "**Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP** (2025–Oct 2026) — Experimental MSc Thesis, [University of Rome \"Tor Vergata\"](https://economia.uniroma2.it/master-science/ba) (Supervisor: [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado)). Working paper in preparation. [Replication repository](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) | [Google Colab walkthrough](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)."
       - bullet: "Benchmarked stateless zero-shot LLM classification (OpenAI GPT-6 Luna) against blind two-coder human annotation and legacy keyword NLP across 23,486 e-commerce apparel reviews (360 annotated into Resellable, Minor Damage, and Severe Damage)."
       - bullet: "Zero-shot LLM reliability (κ = 0.79, 95% bootstrap CI [0.69, 0.88]) matched human inter-coder agreement (κ = 0.69 [0.58, 0.79]) and outperformed legacy NLP (κ = 0.48 [0.32, 0.62]; McNemar p = 0.018), with 0/36 vs. 18/36 missed-damage errors (exact 95% upper bound 9.7%)."
       - bullet: "Built the Predictive Disposition Value (PDV) cost-sensitive model (≥ $13.25/item avoidable repeat-return cost floor under Optoro benchmarks) and proposed a phased Human-in-the-Loop (HITL) Digital Andon Cord workflow for European SMEs."
@@ -84,22 +86,27 @@ cv:
         summary: "Open-source MIT-licensed Python package reproducing all Chapter 4 thesis tables, Appendix D NLP baseline variants, exact intervals, SVG charts, and Colab walkthrough."
 
       - name: Consumer Choice Modeling for Durable Goods
+        url: "https://karimi-erfan.github.io/projects/choice_modeling_durables/"
         date: "2024"
         summary: Stated-preference and discrete-choice analysis of price, warranty length, and spare-part availability trade-offs (Economic Choice Modelling, 30/30).
 
       - name: Regulatory Frameworks for Digital Platforms and AI Market Competition
+        url: "https://karimi-erfan.github.io/projects/digital_platform_regulation/"
         date: "2024"
         summary: Assessment of EU digital-platform and AI competition governance, covering market power, interoperability, and SME compliance (Regulation & Competition Policies, 30/30).
 
       - name: Corporate Financial Statement & Valuation Analysis
+        url: "https://karimi-erfan.github.io/projects/corporate_valuation/"
         date: "2024"
         summary: Step-by-step analysis of income statement, balance sheet, and cash flows to evaluate operating ratios and valuation drivers (Entrepreneurial Finance, 30/30 cum laude).
 
       - name: Extended Producer Responsibility (EPR) Schemes in the EU
+        url: "https://karimi-erfan.github.io/projects/eu_epr_circular/"
         date: "2025"
         summary: Policy evaluation linking EU EPR designs and producer incentives to take-back logistics and end-of-life recovery (Sustainability Management).
 
       - name: Servitization and Subscription-Based Business Models
+        url: "https://karimi-erfan.github.io/projects/servitization_subscriptions/"
         date: "2025"
         summary: Strategic analysis of transitions from product sales to subscription models in durable goods (Product, Service & Innovation Management).
 
@@ -163,4 +170,4 @@ cv:
     References:
       - name: Academic References
         icon: fa-solid fa-user-tie
-        reference: "Available upon request (including MSc thesis supervisor Prof. Corrado Cerruti, University of Rome \"Tor Vergata\", School of Economics)."
+        reference: "Available upon request (including MSc thesis supervisor [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado), [ORCID](https://orcid.org/0000-0002-7751-4101), University of Rome \"Tor Vergata\", School of Economics)."

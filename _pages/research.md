@@ -35,6 +35,13 @@ nav_order: 2
   Figure 2. Asymmetric error profile (exact 95% Clopper–Pearson CIs) and weighted error cost across cost ratios r = 0 to 10. GenAI missed 0/36 damaged items (exact 95% upper bound: 9.7%) compared with 18/36 (50.0%) for legacy keyword NLP (Fisher's exact p = 4.38 × 10⁻⁷; exact paired binomial p = 7.63 × 10⁻⁶).
 </div>
 
+## Artifacts & Verified Sources
+
+- **Code & Data:** [Replication repository (MIT License)](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) &middot; [Interactive Google Colab notebook](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb) &middot; [GitHub Actions CI test suite](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions)
+- **Protocol & Citation:** [Verbatim system prompt](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/prompts/system_prompt.txt) &middot; [Blind coding guideline & HITL tables](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/docs/annotation_guideline.md) &middot; [`CITATION.cff`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff) &middot; [MIT License](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/LICENSE)
+- **Primary Source Data & Benchmarks:** [Women's E-Commerce Clothing Reviews (Kaggle; Nicapotato, 2018)](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews) &middot; [Optoro (Blue Yonder)](https://blueyonder.com/optoro)
+- **Supervision & Institution:** [Prof. Corrado Cerruti — Faculty Page](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado) ([ORCID](https://orcid.org/0000-0002-7751-4101)) &middot; [MSc Business Administration, Tor Vergata](https://economia.uniroma2.it/master-science/ba)
+
 ## Status Note & Scope Boundaries
 
-No peer-reviewed journal articles have been published yet; a manuscript derived from the MSc thesis is currently in preparation. Observing 0/36 missed-damage errors yields an exact 95% Clopper–Pearson upper bound of 9.7%, so operational deployment requires phased Human-in-the-Loop auditing rather than unmonitored automation. Full protocol details, Appendix D variants (A–E), and verification tests live in the [replication repository](https://github.com/karimi-erfan/ecommerce-return-disposition-genai).
+No peer-reviewed journal articles have been published yet; a manuscript derived from the MSc thesis is currently in preparation. Observing 0/36 missed-damage errors yields an exact 95% Clopper–Pearson upper bound of 9.7%, so operational deployment requires phased Human-in-the-Loop auditing rather than unmonitored automation. See the [thesis project page](/projects/return_disposition_genai/) for the full summary table.
