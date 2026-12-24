@@ -1,0 +1,40 @@
+---
+layout: about
+title: about
+permalink: /
+subtitle: Empirical Management Researcher &middot; MSc Business Administration (110/110), <a href="https://en.economia.uniroma2.it/" target="_blank">University of Rome &ldquo;Tor Vergata&rdquo;</a>
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false
+  more_info: >
+    <p>Rome, Italy</p>
+    <p>School of Economics, Tor Vergata (Alumnus)</p>
+    <p>Languages: English (C1), Persian (Native)</p>
+
+selected_papers: true
+social: true
+
+announcements:
+  enabled: true
+  scrollable: false
+  limit: 5
+
+latest_posts:
+  enabled: false
+---
+
+I study how firms evaluate, govern, and capture operational value from generative AI, unstructured customer text, and cost-sensitive decision models. My empirical research sits at the intersection of reverse logistics, quantitative marketing, and information systems, with a focus on practical adoption in SMEs and reproducible statistical testing.
+
+I hold an MSc in Business Administration from the University of Rome "Tor Vergata" (final grade **110/110**, weighted GPA 28.21/30). The program was taught and defended in English. Before Rome, I earned a state-funded BSc in Business Administration at the University of Tehran, ranking in the top 3% of 570,103 national entrance exam candidates.
+
+In my [MSc experimental thesis](/projects/return_disposition_genai/), supervised by [Prof. Corrado Cerruti](https://orcid.org/0000-0002-7102-8160), I benchmarked stateless zero-shot LLM classification against blind human annotation and legacy keyword NLP across 23,486 e-commerce apparel reviews. All replication code, the verbatim prompt, the 340-row coding sheet, and a Google Colab notebook are public on [GitHub](https://github.com/karimi-erfan/ecommerce-return-disposition-genai).
+
+### Research Interests
+
+- **Applied Generative AI & Information Systems:** Zero-shot LLM evaluation on business text, human-in-the-loop (HITL) risk routing, AI governance, and SME digital transformation.
+- **Reverse Logistics & Circular Operations:** Pre-arrival product return disposition, asymmetric misclassification costs, Scope 3 waste reduction, and circular value recovery.
+- **Quantitative Marketing & Decision Analytics:** Voice-of-Customer (VoC) review mining, CRM outcomes, e-commerce return behavior, and discrete-choice modeling.
+
+I am currently preparing a peer-reviewed manuscript based on my thesis findings and applying for funded European PhD positions starting in 2027.

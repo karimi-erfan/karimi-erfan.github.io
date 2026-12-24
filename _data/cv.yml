@@ -1,0 +1,166 @@
+cv:
+  name: Erfan Karimi
+  label: "Empirical Management Researcher (MSc Business Administration, 110/110)"
+  email: erfank13777@gmail.com
+  website: https://karimi-erfan.github.io
+  summary: >
+    Empirical management researcher (MSc Business Administration, University of Rome "Tor Vergata", 110/110)
+    testing generative AI, unstructured text analytics, and cost-sensitive decision models in operations,
+    marketing, and circular supply chains, with applied Python benchmarking and non-parametric inference.
+
+  address:
+    city: Rome
+    region: Italy
+
+  social_networks:
+    - network: GitHub
+      username: karimi-erfan
+    - network: ORCID
+      username: 0009-0009-6802-087X
+
+  sections:
+    Education:
+      - institution: University of Rome "Tor Vergata" (School of Economics)
+        location: Rome, Italy
+        area: "Business Administration (Curriculum: Management)"
+        studyType: MSc
+        start_date: 2023-09
+        end_date: 2026-10
+        score: "110/110 (Weighted Exam GPA: 28.21/30; 120 ECTS)"
+        highlights:
+          - "100% English-taught and defended."
+          - "Experimental Thesis: Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP (Supervisor: Prof. Corrado Cerruti)."
+          - "Selected Coursework: Business Analytics (30/30 cum laude), Entrepreneurial Finance (30/30 cum laude), Economic Choice Modelling (30/30), Regulation & Competition Policies (30/30), International Marketing (30/30), Organisational Dynamics (30/30), Marketing Analytics (29/30), Project Management (29/30), ERP with SAP S/4HANA (Pass)."
+
+      - institution: University of Tehran (Faculty of Management)
+        location: Tehran, Iran
+        area: Business Administration (State-Funded Scholarship)
+        studyType: BSc
+        start_date: 2018-09
+        end_date: 2022-08
+        score: "17.62/20 (Final 6 semesters: 18.85–19.00/20; 138 credits)"
+        highlights:
+          - "Faculty average: 16.21/20. Full-tuition state scholarship (top 3% of 570,103 national entrance exam candidates)."
+          - "Selected Coursework: Management Information Systems (20/20), System Analysis & Design (20/20), Marketing & Market Management (20/20), Financial Management 2 (20/20), Operations Research 2 (19/20), Statistics & Probability 1 (19/20), Research Methods in Management (19/20)."
+
+    Research & Working Papers:
+      - bullet: "**Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP** (2025–Oct 2026) — Experimental MSc Thesis, University of Rome \"Tor Vergata\" (Supervisor: Prof. Corrado Cerruti). Working paper in preparation. [Replication repository](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) | [Google Colab walkthrough](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)."
+      - bullet: "Benchmarked stateless zero-shot LLM classification (OpenAI GPT-6 Luna) against blind two-coder human annotation and legacy keyword NLP across 23,486 e-commerce apparel reviews (360 annotated into Resellable, Minor Damage, and Severe Damage)."
+      - bullet: "Zero-shot LLM reliability (κ = 0.79, 95% bootstrap CI [0.69, 0.88]) matched human inter-coder agreement (κ = 0.69 [0.58, 0.79]) and outperformed legacy NLP (κ = 0.48 [0.32, 0.62]; McNemar p = 0.018), with 0/36 vs. 18/36 missed-damage errors (exact 95% upper bound 9.7%)."
+      - bullet: "Built the Predictive Disposition Value (PDV) cost-sensitive model (≥ $13.25/item avoidable repeat-return cost floor under Optoro benchmarks) and proposed a phased Human-in-the-Loop (HITL) Digital Andon Cord workflow for European SMEs."
+
+    Experience:
+      - company: US Business Brokerage Clients
+        position: B2B Lead Generation & Data Specialist (Freelance)
+        location: Remote
+        start_date: 2026-07
+        end_date: ""
+        highlights:
+          - "Built automated Python web-scraping, data-cleaning, deduplication, and prospect-screening workflows for US business brokers targeting SME owners."
+          - "Screened and qualified B2B prospect datasets against broker acquisition criteria to support structured outreach and deal-sourcing pipelines."
+
+      - company: Investment Courses (UK-Based Education Company)
+        position: Marketing Manager
+        location: Remote
+        start_date: 2022-09
+        end_date: 2023-08
+        highlights:
+          - "Directed SEO, content, and multi-channel digital marketing campaigns using Google Analytics and Search Console to track organic traffic and lead quality."
+          - "Analyzed campaign KPIs, conversion funnels, and A/B test results in Excel to refine audience targeting, email outreach, and channel budget allocation."
+
+      - company: Amootech (EdTech SME)
+        position: Co-Founder & Marketing Lead
+        location: Tehran, Iran
+        start_date: 2020-10
+        end_date: 2022-08
+        highlights:
+          - "Co-founded an EdTech SME advising national university-entrance exam candidates; led digital strategy, SEO, pricing coordination, and web analytics."
+          - "Grew Instagram reach from 0 to 100,000+ followers in under 8 months through audience segmentation, iterative A/B testing, and conversion tracking."
+
+    Projects:
+      - name: E-Commerce Return Disposition Replication Package (v1.3.0)
+        url: "https://github.com/karimi-erfan/ecommerce-return-disposition-genai"
+        date: "2026"
+        summary: "Open-source MIT-licensed Python package reproducing all Chapter 4 thesis tables, Appendix D NLP baseline variants, exact intervals, SVG charts, and Colab walkthrough."
+
+      - name: Consumer Choice Modeling for Durable Goods
+        date: "2024"
+        summary: Stated-preference and discrete-choice analysis of price, warranty length, and spare-part availability trade-offs (Economic Choice Modelling, 30/30).
+
+      - name: Regulatory Frameworks for Digital Platforms and AI Market Competition
+        date: "2024"
+        summary: Assessment of EU digital-platform and AI competition governance, covering market power, interoperability, and SME compliance (Regulation & Competition Policies, 30/30).
+
+      - name: Corporate Financial Statement & Valuation Analysis
+        date: "2024"
+        summary: Step-by-step analysis of income statement, balance sheet, and cash flows to evaluate operating ratios and valuation drivers (Entrepreneurial Finance, 30/30 cum laude).
+
+      - name: Extended Producer Responsibility (EPR) Schemes in the EU
+        date: "2025"
+        summary: Policy evaluation linking EU EPR designs and producer incentives to take-back logistics and end-of-life recovery (Sustainability Management).
+
+      - name: Servitization and Subscription-Based Business Models
+        date: "2025"
+        summary: Strategic analysis of transitions from product sales to subscription models in durable goods (Product, Service & Innovation Management).
+
+    Awards:
+      - title: Maximum Final Degree Grade (110/110)
+        date: "2026"
+        awarder: University of Rome "Tor Vergata"
+        summary: "MSc in Business Administration (Weighted Exam GPA: 28.21/30)."
+
+      - title: Course Distinctions (30/30 cum laude)
+        date: "2024"
+        awarder: University of Rome "Tor Vergata"
+        summary: Awarded in Business Analytics and Entrepreneurial Finance.
+
+      - title: Full-Tuition State Scholarship — Top 3% National Rank
+        date: "2018"
+        awarder: University of Tehran
+        summary: Ranked in the top 3% of 570,103 candidates in Iran's national university entrance exam (2018–2022).
+
+    Skills:
+      - name: Empirical & Quantitative Methods
+        icon: fa-solid fa-chart-line
+        keywords:
+          - Non-parametric testing (McNemar, Fisher's exact, exact paired binomial, Clopper–Pearson CIs)
+          - Inter-rater reliability (Cohen's κ) & percentile bootstrap CIs
+          - Cost-sensitive decision modeling (PDV)
+          - Discrete-choice & stated-preference modeling
+          - Operations research & applied analytics
+      - name: Computational & Enterprise Tools
+        icon: fa-solid fa-code
+        keywords:
+          - Python (applied analytics, web scraping, statistical testing, LLM API evaluation)
+          - Zero-shot LLM prompting & legacy NLP benchmarking
+          - SAP S/4HANA (extracurricular course, passed)
+          - Advanced Excel (modeling & PivotTables)
+          - Git, GitHub Actions CI & Typst / LaTeX
+      - name: Domain Frameworks
+        icon: fa-solid fa-layer-group
+        keywords:
+          - Human-in-the-Loop (HITL) AI governance & Digital Andon Cord
+          - Reverse logistics & circular economy (Scope 3 / EPR)
+          - Voice-of-Customer (VoC) analytics & CRM
+          - Digital platform regulation & B2B SaaS for SMEs
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-compass
+        keywords:
+          - Applied Generative AI & NLP in Organizations
+          - Business & Marketing Analytics
+          - Reverse Logistics & Circular Supply Chains
+          - Human-in-the-Loop (HITL) Decision Making
+          - AI Governance & SME Digitalization
+
+    Languages:
+      - name: English
+        summary: "Fluent, C1 (MSc 100% taught and defended in English)"
+      - name: Persian
+        summary: Native
+
+    References:
+      - name: Academic References
+        icon: fa-solid fa-user-tie
+        reference: "Available upon request (including MSc thesis supervisor Prof. Corrado Cerruti, University of Rome \"Tor Vergata\", School of Economics)."

@@ -1,0 +1,21 @@
+---
+---
+
+@mastersthesis{karimi2026return,
+  abbr         = {MSc Thesis},
+  bibtex_show  = {true},
+  selected     = {true},
+  title        = {Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP},
+  author       = {Karimi, Erfan},
+  school       = {University of Rome ``Tor Vergata'', School of Economics},
+  address      = {Rome, Italy},
+  year         = {2026},
+  month        = {oct},
+  type         = {Master of Science Thesis in Business Administration},
+  note         = {Supervisor: Prof. Corrado Cerruti. Working paper in preparation.},
+  abstract     = {Reverse-logistics studies usually model product return disposition from structured reason codes after warehouse arrival, while Voice-of-Customer (VoC) text mining focuses on sentiment and churn. This experimental thesis tests whether a stateless zero-shot large language model (OpenAI GPT-6 Luna) can predict the physical condition of returned apparel (Resellable, Minor Damage, or Severe Damage) directly from free-text customer reviews. Across 23,486 Kaggle apparel reviews, 360 were annotated in a three-stage blind protocol (20 calibration, 340 main evaluation set). Zero-shot GenAI achieved Cohen's kappa = 0.79 (95% bootstrap CI [0.69, 0.88]), matching blind human inter-coder agreement (kappa = 0.69 [0.58, 0.79]) and outperforming a legacy keyword NLP baseline (kappa = 0.48 [0.32, 0.62]; McNemar chi-square = 5.63, p = 0.018). Crucially, GenAI recorded 0/36 missed-damage errors versus 18/36 (50%) for legacy NLP (Fisher's exact p = 4.38e-7; exact paired binomial p = 7.63e-6). Observing 0/36 yields an exact 95% Clopper-Pearson upper bound of 9.7%, so operational deployment requires phased Human-in-the-Loop auditing and a Digital Andon warning rule. Under Optoro benchmarks ($50 item, 26.5% repeat-return probability), the Predictive Disposition Value (PDV) model establishes a conservative avoidable cost floor of >= $13.25 per misclassified damaged item.},
+  code         = {https://github.com/karimi-erfan/ecommerce-return-disposition-genai},
+  website      = {https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb},
+  preview      = {thesis_fig1.png},
+  annotation   = {Replication code, verbatim system prompt, 340-row coding sheet, and CI test suite available on GitHub (MIT license).}
+}

@@ -1,0 +1,53 @@
+---
+layout: page
+title: E-Commerce Return Disposition (GenAI)
+description: MSc thesis replication package benchmarking zero-shot LLM triage against human coding and legacy NLP.
+img: assets/img/projects/return_disposition.png
+importance: 1
+category: research
+related_publications: true
+---
+
+Companion replication package and empirical evaluation for my MSc thesis at the University of Rome "Tor Vergata" (School of Economics, Oct 2026; Supervisor: Prof. Corrado Cerruti). A peer-reviewed manuscript based on these findings is in preparation.
+
+- **Repository (MIT License):** [github.com/karimi-erfan/ecommerce-return-disposition-genai](https://github.com/karimi-erfan/ecommerce-return-disposition-genai)
+- **Interactive Notebook:** [Run in Google Colab](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)
+- **Automated Verification:** [GitHub Actions CI (Python 3.10–3.12 + Ruff)](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions)
+
+## Research Design
+
+Reverse-logistics studies usually model product return disposition from structured reason codes after warehouse arrival. Voice-of-Customer (VoC) text mining focuses on sentiment and churn instead. This thesis tests whether a general-purpose large language model used zero-shot (**OpenAI GPT-6 Luna**, stateless API calls, `high` reasoning effort) can predict the physical condition of returned apparel (`Resellable`, `Minor Damage`, or `Severe Damage`) directly from free-text reviews.
+
+Across 23,486 rows (22,641 non-empty reviews) in the *Women's E-Commerce Clothing Reviews* dataset (Kaggle; Nicapotato, 2018), 360 reviews were labeled under a three-stage blind protocol: 20 calibration reviews to lock two tie-breaking rules (excluded from Chapter 4 metrics), followed by 340 main-sample reviews coded independently by two raters blind to star ratings and recommendation flags.
+
+## Headline Empirical Results (N = 340 Main Set)
+
+| Comparison | Cohen's κ | 95% Bootstrap CI | Missed-Damage Errors (n = 36) | Avoidable Cost Floor |
+| :--- | :---: | :---: | :---: | :---: |
+| **Zero-Shot GenAI (Run 1) vs. Consensus** | **0.79** | `[0.69, 0.88]` | **0 / 36 (0.0%)** | **$0.00** |
+| **Human Coder 1 vs. Coder 2 (pre-discussion)** | **0.69** | `[0.58, 0.79]` | — | — |
+| **Legacy Keyword NLP vs. Consensus** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50.0%)** | **$238.50** (≥ $13.25/item) |
+
+Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
+
+<div class="row mt-3">
+  <div class="col-sm-12 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/fig1_kappa_bootstrap_ci.svg" title="Cohen's kappa with 95% bootstrap confidence intervals" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  Figure 1. Inter-rater and classifier reliability on the blind-coded evaluation set (N = 340; 2,000 bootstrap resamples). Because the intervals overlap, zero-shot LLM reliability is comparable to human coders rather than demonstrably higher.
+</div>
+
+<div class="row mt-3">
+  <div class="col-sm-12 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/fig2_error_asymmetry_pdv.svg" title="Error asymmetry and weighted cost sensitivity" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  Figure 2. Asymmetric error rates with exact 95% Clopper–Pearson intervals and weighted error cost across cost ratios r = 0 to 10.
+</div>
+
+## Honest Scope & Operational Design
+
+Observing 0/36 missed-damage errors yields an exact 95% Clopper–Pearson upper bound of 9.7%. Operational use in e-commerce SMEs therefore requires phased Human-in-the-Loop auditing (shadow mode, assisted routing, and aggregate SKU/supplier damage alerts via a Digital Andon Cord rule) rather than unmonitored automation. Full details appear in [`docs/annotation_guideline.md`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/docs/annotation_guideline.md) and in the thesis entry on the [Research page](/research/).
