@@ -29,6 +29,10 @@ Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothi
 | **Human Coders (pre-disc.)** | **0.69** | `[0.58, 0.79]` | — | — |
 | **Legacy Keyword NLP** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50%)** | **$238.50** |
 
+<p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: -0.5rem;">
+  <em style="color: inherit;">Note:</em> &ldquo;pre-disc.&rdquo; denotes blind inter-coder agreement between the two human raters before resolving 19 disagreements into the consensus benchmark. Because missed-damage errors and cost floors are evaluated against that consensus, those two columns are not defined (&mdash;) for that row.
+</p>
+
 Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under [Optoro](https://blueyonder.com/optoro) benchmarks ($50 item, 26.5% repeat-return probability), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
 
 <div class="row mt-3">
@@ -52,3 +56,19 @@ Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged 
 ## Honest Scope & Operational Design
 
 Observing 0/36 missed-damage errors yields an exact 95% Clopper–Pearson upper bound of 9.7%. Operational use in e-commerce SMEs therefore requires phased Human-in-the-Loop auditing (shadow mode, assisted routing, and aggregate SKU/supplier damage alerts via a Digital Andon Cord rule) rather than unmonitored automation. Full details appear in [`docs/annotation_guideline.md`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/docs/annotation_guideline.md) and in the thesis entry on the [Research page](/research/).
+
+## Cite This Work
+
+```bibtex
+@mastersthesis{karimi2026return,
+  author  = {Karimi, Erfan},
+  title   = {Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP},
+  school  = {University of Rome ``Tor Vergata'', School of Economics},
+  address = {Rome, Italy},
+  year    = {2026},
+  month   = {oct},
+  type    = {Master of Science Thesis in Business Administration},
+  note    = {Supervisor: Prof. Corrado Cerruti. Working paper in preparation.},
+  url     = {https://github.com/karimi-erfan/ecommerce-return-disposition-genai}
+}
+```
