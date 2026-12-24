@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Digital Platform & AI Market Policy
+title: Digital Platform Regulation
 description: Evaluation of European platform and AI competition governance and SME compliance effects.
 img: assets/img/projects/digital_regulation.png
 importance: 3

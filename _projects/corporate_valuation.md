@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Financial Statement & Valuation Analysis
+title: Financial Statement Valuation
 description: Full statement-by-statement analysis of operating ratios, financial performance, and valuation drivers.
 img: assets/img/projects/corporate_valuation.png
 importance: 4

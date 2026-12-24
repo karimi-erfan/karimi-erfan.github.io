@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Consumer Choice for Durable Goods
+title: Durable Goods Choice Modeling
 description: Stated-preference and discrete-choice analysis of price, warranty length, and spare-part availability.
 img: assets/img/projects/choice_modeling.png
 importance: 2

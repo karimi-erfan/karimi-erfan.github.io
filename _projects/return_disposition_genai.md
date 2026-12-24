@@ -5,7 +5,7 @@ description: MSc thesis replication package benchmarking zero-shot LLM triage ag
 img: assets/img/projects/return_disposition.png
 importance: 1
 category: research
-related_publications: true
+related_publications: false
 ---
 
 Companion replication package and empirical evaluation for my MSc thesis at the University of Rome "Tor Vergata" (School of Economics, Oct 2026; Supervisor: Prof. Corrado Cerruti). A peer-reviewed manuscript based on these findings is in preparation.
@@ -22,13 +22,13 @@ Across 23,486 rows (22,641 non-empty reviews) in the *Women's E-Commerce Clothin
 
 ## Headline Empirical Results (N = 340 Main Set)
 
-| Comparison | Cohen's κ | 95% Bootstrap CI | Missed-Damage Errors (n = 36) | Avoidable Cost Floor |
+| Comparison | Cohen's κ | 95% CI | Missed (n=36) | Cost Floor |
 | :--- | :---: | :---: | :---: | :---: |
-| **Zero-Shot GenAI (Run 1) vs. Consensus** | **0.79** | `[0.69, 0.88]` | **0 / 36 (0.0%)** | **$0.00** |
-| **Human Coder 1 vs. Coder 2 (pre-discussion)** | **0.69** | `[0.58, 0.79]` | — | — |
-| **Legacy Keyword NLP vs. Consensus** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50.0%)** | **$238.50** (≥ $13.25/item) |
+| **Zero-Shot GenAI (Run 1)** | **0.79** | `[0.69, 0.88]` | **0 / 36 (0%)** | **$0.00** |
+| **Human Coders (pre-disc.)** | **0.69** | `[0.58, 0.79]` | — | — |
+| **Legacy Keyword NLP** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50%)** | **$238.50** |
 
-Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
+Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under Optoro benchmarks ($50 item, 26.5% repeat-return probability), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
 
 <div class="row mt-3">
   <div class="col-sm-12 mt-3 mt-md-0">

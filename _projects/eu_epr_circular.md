@@ -1,6 +1,6 @@
 ---
 layout: page
-title: EU Extended Producer Responsibility (EPR)
+title: EU EPR & Circular Economy
 description: Assessment of European EPR schemes linking producer incentives to take-back recovery.
 img: assets/img/projects/eu_epr_circular.png
 importance: 5

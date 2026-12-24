@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Servitization & Subscription Models
+title: Servitization & Subscriptions
 description: Analysis of transitions from product sales to subscription models in durable goods.
 img: assets/img/projects/servitization.png
 importance: 6
