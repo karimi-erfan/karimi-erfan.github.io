@@ -5,8 +5,8 @@ cv:
   website: https://karimi-erfan.github.io
   summary: >
     Empirical management researcher (MSc Business Administration, University of Rome "Tor Vergata", 110/110)
-    testing generative AI, unstructured text analytics, and cost-sensitive decision models in operations,
-    marketing, and circular supply chains, with applied Python benchmarking and non-parametric inference.
+    studying applied generative AI, unstructured text analytics, and cost-sensitive decision models across
+    operations, marketing, and circular supply chains, with Python benchmarking and non-parametric inference.
 
   address:
     city: Rome
@@ -53,22 +53,22 @@ cv:
 
     Experience:
       - company: US Business Brokerage Clients
-        position: B2B Lead Generation & Data Specialist (Freelance)
+        position: Data & AI Analyst (Freelance)
         location: Remote
-        start_date: 2026-07
-        end_date: ""
+        start_date: 2025
+        end_date: 2026
         highlights:
-          - "Built automated Python web-scraping, data-cleaning, deduplication, and prospect-screening workflows for US business brokers targeting SME owners."
-          - "Screened and qualified B2B prospect datasets against broker acquisition criteria to support structured outreach and deal-sourcing pipelines."
+          - "Built Python web-scraping, entity-deduplication, and enrichment pipelines across 100,000+ US SME records (dental >$2M revenue, 10+ staff; HVAC >$1M)."
+          - "Applied AI-assisted text classification and financial/headcount screening rules to filter unstructured business records into validated acquisition-target databases."
 
-      - company: Investment Courses (UK-Based Education Company)
+      - company: Investment Courses (UK Financial Education)
         position: Marketing Manager
         location: Remote
         start_date: 2022-09
         end_date: 2023-08
         highlights:
-          - "Directed SEO, content, and multi-channel digital marketing campaigns using Google Analytics and Search Console to track organic traffic and lead quality."
-          - "Analyzed campaign KPIs, conversion funnels, and A/B test results in Excel to refine audience targeting, email outreach, and channel budget allocation."
+          - "Led a cross-functional marketing and content team directing SEO, multi-channel acquisition, and web analytics (Google Analytics, Search Console)."
+          - "Designed pricing, offer, and A/B funnel experiments with Excel KPI modeling to evaluate customer acquisition performance and reallocate channel budgets."
 
       - company: Amootech (EdTech SME)
         position: Co-Founder & Marketing Lead
@@ -76,8 +76,16 @@ cv:
         start_date: 2020-10
         end_date: 2022-08
         highlights:
-          - "Co-founded an EdTech SME advising national university-entrance exam candidates; led digital strategy, SEO, pricing coordination, and web analytics."
-          - "Grew Instagram reach from 0 to 100,000+ followers in under 8 months through audience segmentation, iterative A/B testing, and conversion tracking."
+          - "Co-founded an EdTech SME; directed digital growth strategy, SEO, pricing experiments, and cross-functional marketing and production teams across product and sales operations."
+          - "Scaled audience reach from 0 to 300,000+ Instagram followers and expanded organic web traffic through behavioral segmentation, iterative A/B testing, and conversion-funnel analytics."
+
+      - company: University of Tehran
+        position: Teaching Assistant (Exercise Sessions)
+        location: Tehran, Iran
+        start_date: 2020
+        end_date: 2022
+        highlights:
+          - "Led undergraduate exercise sessions in Management Information Systems (20/20) and Operations Research (19/20) and guided students on analytical models and exam problem sets."
 
     Projects:
       - name: E-Commerce Return Disposition Replication Package (v1.3.0)
@@ -85,30 +93,35 @@ cv:
         date: "2026"
         summary: "Open-source MIT-licensed Python package reproducing all Chapter 4 thesis tables, Appendix D NLP baseline variants, exact intervals, SVG charts, and Colab walkthrough."
 
-      - name: Consumer Choice Modeling for Durable Goods
-        url: "https://karimi-erfan.github.io/projects/choice_modeling_durables/"
+      - name: Applied Statistical Modeling & Data Analysis Lab (SAS / STATA)
+        url: "https://karimi-erfan.github.io/projects/business_analytics_lab/"
         date: "2024"
-        summary: Stated-preference and discrete-choice analysis of price, warranty length, and spare-part availability trade-offs (Economic Choice Modelling, 30/30).
+        summary: "Real-data statistical modeling in SAS and STATA (full SAS lab credit): OLS regression, ANOVA, Logit/Probit, PCA, clustering, and forecasting (Business Analytics, 30/30 cum laude)."
 
-      - name: Regulatory Frameworks for Digital Platforms and AI Market Competition
-        url: "https://karimi-erfan.github.io/projects/digital_platform_regulation/"
-        date: "2024"
-        summary: Assessment of EU digital-platform and AI competition governance, covering market power, interoperability, and SME compliance (Regulation & Competition Policies, 30/30).
-
-      - name: Corporate Financial Statement & Valuation Analysis
-        url: "https://karimi-erfan.github.io/projects/corporate_valuation/"
-        date: "2024"
-        summary: Step-by-step analysis of income statement, balance sheet, and cash flows to evaluate operating ratios and valuation drivers (Entrepreneurial Finance, 30/30 cum laude).
-
-      - name: Extended Producer Responsibility (EPR) Schemes in the EU
-        url: "https://karimi-erfan.github.io/projects/eu_epr_circular/"
+      - name: "Human vs. AI Financial Statement Analysis: Brunello Cucinelli S.p.A."
+        url: "https://karimi-erfan.github.io/projects/brunello_cucinelli_ai_finance/"
         date: "2025"
-        summary: Policy evaluation linking EU EPR designs and producer incentives to take-back logistics and end-of-life recovery (Sustainability Management).
+        summary: "Parallel human and AI financial reports and a 7-sheet Excel model (2020–2023): consolidated statements, debt, cash-conversion, and valuation ratios (MSc Applied Research Project)."
 
-      - name: Servitization and Subscription-Based Business Models
-        url: "https://karimi-erfan.github.io/projects/servitization_subscriptions/"
+      - name: "Survey-Based Market-Entry Analytics: Oro D'Italia into Japan"
+        url: "https://karimi-erfan.github.io/projects/oro_ditalia_japan/"
+        date: "2024"
+        summary: "Consumer survey analysis in Excel for FDI café entry into Japan: willingness-to-pay tiers (n = 198: 106 premium vs. 92 price-sensitive), user clusters, and omnichannel pricing (Marketing Analytics, 29/30)."
+
+      - name: "Regionale by Trenitalia: Market Research & Brand Repositioning"
+        url: "https://karimi-erfan.github.io/projects/trenitalia_regionale/"
         date: "2025"
-        summary: Strategic analysis of transitions from product sales to subscription models in durable goods (Product, Service & Innovation Management).
+        summary: "36-slide team study for Premio Marketing (SIM): primary survey (n = 102; 88.2% recent riders), PESTEL/SWOT, segmentation, and digital repositioning strategy."
+
+      - name: "Antitrust & Access-Pricing Paper: Albion Water v. Ofwat (Dŵr Cymru)"
+        url: "https://karimi-erfan.github.io/projects/albion_water_antitrust/"
+        date: "2024"
+        summary: "6-page individual paper on UK water monopoly abuse, margin squeeze, ECPR access pricing, entry barriers, efficiency, and consumer welfare (Regulation & Competition Policies, 30/30)."
+
+      - name: "SAP S/4HANA ERPsim Operations Series & BPMN Process Modeling"
+        url: "https://karimi-erfan.github.io/projects/sap_erpsim_bpmn/"
+        date: "2025"
+        summary: "Three team reports in SAP S/4HANA ERPsim (Importer, Logistics, Manufacturing) with BPMN modeling and Excel ERP analytics (extracurricular, Pass)."
 
     Awards:
       - title: Maximum Final Degree Grade (110/110)
@@ -130,6 +143,7 @@ cv:
       - name: Empirical & Quantitative Methods
         icon: fa-solid fa-chart-line
         keywords:
+          - OLS regression, Logit/Probit, ANOVA, PCA, clustering & forecasting
           - Non-parametric testing (McNemar, Fisher's exact, exact paired binomial, Clopper–Pearson CIs)
           - Inter-rater reliability (Cohen's κ) & percentile bootstrap CIs
           - Cost-sensitive decision modeling (PDV)
@@ -138,9 +152,10 @@ cv:
       - name: Computational & Enterprise Tools
         icon: fa-solid fa-code
         keywords:
-          - Python (applied analytics, web scraping, statistical testing, LLM API evaluation)
+          - Python (applied analytics, web scraping, cleaning/enrichment, statistical testing & LLM APIs)
           - Zero-shot LLM prompting & legacy NLP benchmarking
-          - SAP S/4HANA (extracurricular course, passed)
+          - SAS, STATA & R (applied lab & coursework)
+          - SAP S/4HANA (ERPsim) & BPMN process modeling
           - Advanced Excel (modeling & PivotTables)
           - Git, GitHub Actions CI & Typst / LaTeX
       - name: Domain Frameworks
