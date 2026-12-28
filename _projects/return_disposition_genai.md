@@ -1,7 +1,7 @@
 ---
 layout: page
 title: E-Commerce Return Disposition (GenAI)
-description: MSc thesis replication package benchmarking zero-shot LLM triage against human coding and legacy NLP.
+description: MSc thesis replication package benchmarking zero-shot LLM screening against human coding and legacy NLP.
 img: assets/img/projects/return_disposition.png
 importance: 1
 category: research
@@ -19,7 +19,7 @@ Companion replication package and empirical evaluation for my MSc thesis at the 
 
 Reverse-logistics studies usually model product return disposition from structured reason codes after warehouse arrival. Voice-of-Customer (VoC) text mining focuses on sentiment and churn instead. This thesis tests whether a general-purpose large language model used zero-shot (**OpenAI GPT-6 Luna**, stateless API calls, `high` reasoning effort) can predict the physical condition of returned apparel (`Resellable`, `Minor Damage`, or `Severe Damage`) directly from free-text reviews.
 
-Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothing Reviews* dataset (Kaggle; Nicapotato, 2018)](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews), 360 reviews were labeled under a three-stage blind protocol: 20 calibration reviews to lock two tie-breaking rules (excluded from Chapter 4 metrics), followed by 340 main-sample reviews coded independently by two raters blind to star ratings and recommendation flags.
+Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothing Reviews* dataset (Kaggle; Nicapotato, 2018)](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews), 360 reviews were labeled under a three-stage blind protocol: 20 calibration reviews to lock two tie-breaking rules (excluded from Chapter 4 metrics), followed by 340 main-sample reviews coded independently by two human coders blind to star ratings and recommendation flags.
 
 ## Headline Empirical Results (N = 340 Main Set)
 
@@ -30,7 +30,7 @@ Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothi
 | **Legacy Keyword NLP** | **0.48** | `[0.32, 0.62]` | **18 / 36 (50%)** | **$238.50** |
 
 <p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: -0.5rem;">
-  <em style="color: inherit;">Note:</em> &ldquo;pre-disc.&rdquo; denotes blind inter-coder agreement between the two human raters before resolving 19 disagreements into the consensus benchmark. Because missed-damage errors and cost floors are evaluated against that consensus, those two columns are not defined (&mdash;) for that row.
+  <em style="color: inherit;">Note:</em> &ldquo;pre-disc.&rdquo; denotes blind inter-coder agreement between the two human coders before resolving 19 disagreements into the consensus benchmark. Because missed-damage errors and cost floors are evaluated against that consensus, those two columns are not defined (&mdash;) for that row.
 </p>
 
 Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under [Optoro](https://blueyonder.com/optoro) benchmarks (26.5% return-processing cost on an assumed $50 item), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
