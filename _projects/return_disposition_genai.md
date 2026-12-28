@@ -33,7 +33,7 @@ Across 23,486 rows (22,641 non-empty reviews) in the [*Women's E-Commerce Clothi
   <em style="color: inherit;">Note:</em> &ldquo;pre-disc.&rdquo; denotes blind inter-coder agreement between the two human raters before resolving 19 disagreements into the consensus benchmark. Because missed-damage errors and cost floors are evaluated against that consensus, those two columns are not defined (&mdash;) for that row.
 </p>
 
-Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under [Optoro](https://blueyonder.com/optoro) benchmarks ($50 item, 26.5% repeat-return probability), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
+Continuity-corrected McNemar testing gives χ² = 5.63 (p = 0.018). For damaged garments, Fisher's exact test gives p = 4.38 × 10⁻⁷ and the exact paired binomial test gives p = 7.63 × 10⁻⁶. Under [Optoro](https://blueyonder.com/optoro) benchmarks (26.5% return-processing cost on an assumed $50 item), the 18 legacy NLP missed-damage errors create an avoidable cost floor of $238.50 (≥ $13.25/item). Two independent LLM runs achieved 97.35% raw agreement (κ = 0.89) at a total API cost of $0.06.
 
 <div class="row mt-3">
   <div class="col-sm-12 mt-3 mt-md-0">
