@@ -2,7 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: Empirical Management Researcher &middot; MSc Business Administration (110/110), <a href="https://economia.uniroma2.it/en/" target="_blank">University of Rome &ldquo;Tor Vergata&rdquo;</a>
+subtitle: >-
+  Empirical Management Researcher &middot; MSc Business Administration (110/110),
+  <a href="https://economia.uniroma2.it/en/" target="_blank">University of Rome &ldquo;Tor Vergata&rdquo;</a>
+  <br>
+  <a href="/assets/pdf/Erfan_Karimi_CV.pdf" target="_blank">Download CV (PDF)</a>
+  &middot;
+  <a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai" target="_blank">Thesis Replication Code</a>
 
 profile:
   align: right
