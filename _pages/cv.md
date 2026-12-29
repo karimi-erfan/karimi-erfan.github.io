@@ -12,8 +12,10 @@ permalink: /cv/
 <h2>Education</h2>
 <div class="entry"><time>2023–2026</time><div><h3>MSc in Business Administration</h3><p>University of Rome “Tor Vergata”, Italy<br>110/110 (Maximum Grade) · 120 ECTS</p><p><a href="/research/">Thesis on return screening</a> supervised by Prof. Corrado Cerruti.</p></div></div>
 <div class="entry"><time>2018–2022</time><div><h3>BSc in Business Administration</h3><p>University of Tehran, Iran<br>Full-tuition state scholarship. Top 3% of 570,103 entrance exam candidates.</p></div></div>
-<h2>Experience</h2>
-<div class="entry"><time>2025–2026</time><div><h3>Freelance data and AI analyst</h3><p>I built Python tools to clean and screen more than 100,000 records on small and medium-sized US businesses.</p></div></div>
+<h2>Behavioural economics experiment</h2>
+<div class="entry"><time>Apr 2024</time><div><h3>University of Rome “Tor Vergata”</h3><p>I participated in an experiment on game-theoretic decision-making. Davide Bellucci organised the session.</p></div></div>
+<h2>Previous experience</h2>
+<div class="entry"><time>2024–2025</time><div><h3>Data and AI analyst · Completed freelance projects</h3><p>I built Python tools to clean and screen more than 100,000 records on small and medium-sized US businesses.</p></div></div>
 <div class="entry"><time>2022–2023</time><div><h3>Marketing manager · Investment Courses</h3><p>I led a marketing and content team and used pricing tests to inform acquisition budgets.</p></div></div>
 <div class="entry"><time>2020–2022</time><div><h3>Co-founder and marketing lead · Amootech</h3><p>I coordinated marketing and production at an education company and tested prices and content formats.</p></div></div>
 <div class="entry"><time>2020–2022</time><div><h3>Teaching assistant · University of Tehran</h3><p>I led undergraduate exercise sessions in Management Information Systems and Operations Research.</p></div></div>
