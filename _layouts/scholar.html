@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% unless page.url == '/' %}{{ page.title | escape }} · {% endunless %}Erfan Karimi{% if page.url == '/' %} · Management research{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }} · Erfan Karimi">
+<meta property="og:description" content="{{ page.description | default: site.description | strip | escape }}">
+<meta property="og:image" content="https://karimi-erfan.github.io/assets/img/prof_pic.jpg">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/css/scholar.css?v=3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Erfan Karimi","url":"https://karimi-erfan.github.io/","image":"https://karimi-erfan.github.io/assets/img/prof_pic.jpg","sameAs":["https://orcid.org/0009-0009-6802-087X","https://github.com/karimi-erfan"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Rome Tor Vergata"},{"@type":"CollegeOrUniversity","name":"University of Tehran"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/">Erfan Karimi</a><nav aria-label="Primary">
+<a href="/">About</a><a href="/research/">Research</a><a href="/projects/">Projects</a><a href="/repositories/">Code</a><a href="/cv/">CV</a>
+</nav></header>
+<main id="main">
+{% if page.collection == 'projects' %}<article><a class="label" href="/projects/">← Projects</a><h1>{{ page.title }}</h1>{{ content }}<p class="links"><a href="/research/">Thesis research</a><a href="/assets/pdf/Erfan_Karimi_CV.pdf">CV (PDF)</a></p></article>
+{% elsif page.collection == 'news' %}<article><a class="label" href="/news/">News</a><h1>{{ page.title }}</h1>{{ content }}</article>
+{% else %}{{ content }}{% endif %}
+</main>
+<footer><span>Erfan Karimi · Rome, Italy</span><a href="mailto:erfan.karimi.research@gmail.com">erfan.karimi.research@gmail.com</a><a rel="me" href="https://orcid.org/0009-0009-6802-087X">ORCID</a><a rel="me" href="https://github.com/karimi-erfan">GitHub</a><a href="/news/">News</a></footer>
+<script>for(const a of document.querySelectorAll('nav a'))if(a.pathname===location.pathname||(a.pathname!=='/'&&location.pathname.startsWith(a.pathname)))a.setAttribute('aria-current','page')</script>
+</body></html>

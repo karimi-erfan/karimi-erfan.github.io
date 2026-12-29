@@ -1,12 +1,20 @@
 ---
-layout: cv
+layout: scholar
+title: "Curriculum vitae"
 permalink: /cv/
-title: CV
-nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/Erfan_Karimi_CV.pdf
-cv_format: rendercv
-description: Academic curriculum vitae (public web edition). Full contact details and references are available on request.
-toc:
-  sidebar: left
 ---
+
+<article>
+<div class="label">Erfan Karimi · Rome, Italy</div>
+<h1>Curriculum vitae</h1>
+<p class="lead">My research connects information systems and operations. I use customer text and human coding to test how automated decisions affect the work people do.</p>
+<p class="links"><a href="/assets/pdf/Erfan_Karimi_CV.pdf">Download CV · 2 pages ↓</a><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">MSc thesis ↓</a><a href="https://orcid.org/0009-0009-6802-087X">ORCID</a></p>
+<h2>Education</h2>
+<div class="entry"><time>2023–2026</time><div><h3>MSc in Business Administration</h3><p>University of Rome “Tor Vergata”, Italy<br>110/110 (Maximum Grade) · 120 ECTS</p><p><a href="/research/">Thesis on return screening</a> supervised by Prof. Corrado Cerruti.</p></div></div>
+<div class="entry"><time>2018–2022</time><div><h3>BSc in Business Administration</h3><p>University of Tehran, Iran<br>Full-tuition state scholarship. Top 3% of 570,103 entrance exam candidates.</p></div></div>
+<h2>Experience</h2>
+<div class="entry"><time>2025–2026</time><div><h3>Freelance data and AI analyst</h3><p>I built Python tools to clean and screen more than 100,000 records on small and medium-sized US businesses.</p></div></div>
+<div class="entry"><time>2022–2023</time><div><h3>Marketing manager · Investment Courses</h3><p>I led a marketing and content team and used pricing tests to inform acquisition budgets.</p></div></div>
+<div class="entry"><time>2020–2022</time><div><h3>Co-founder and marketing lead · Amootech</h3><p>I coordinated marketing and production at an education company and tested prices and content formats.</p></div></div>
+<div class="entry"><time>2020–2022</time><div><h3>Teaching assistant · University of Tehran</h3><p>I led undergraduate exercise sessions in Management Information Systems and Operations Research.</p></div></div>
+<p class="links"><a href="/projects/">Selected projects →</a><a href="mailto:erfan.karimi.research@gmail.com">Contact me</a></p></article>

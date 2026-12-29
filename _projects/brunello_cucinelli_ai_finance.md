@@ -1,26 +1,12 @@
 ---
-layout: page
-title: Human vs. AI Financial Analysis
-description: Parallel human and AI financial statement analysis of Brunello Cucinelli S.p.A. (2020–2023).
-importance: 3
+layout: scholar
+title: "Financial analysis with and without AI"
+description: "A comparison of two readings of Brunello Cucinelli’s accounts for 2020–2023."
+permalink: /projects/brunello_cucinelli_ai_finance/
+importance: 2
 category: coursework
 ---
 
-- **Type:** MSc Applied Research Project (2-person team; non-transcript coursework following mid-year track switch)
-- **Institution:** [University of Rome "Tor Vergata", School of Economics](https://economia.uniroma2.it/en/)
-- **Year:** 2025
-
-## Overview
-
-This team project examined **Brunello Cucinelli S.p.A.** across **2020–2023** through two parallel financial statement analyses: one completed with a traditional human workflow and one assisted by generative AI. Alongside separate written reports and presentations for each approach, the team built a **7-sheet Excel financial model**.
-
-## Financial Analysis Scope
-
-- Consolidated balance sheet, income statement, comprehensive income, cash flows, and changes in equity
-- Horizontal year-on-year changes and vertical common-size structure
-- Liquidity, activity, debt, profitability, and market-valuation ratios
-- Inventory turnover, receivables collection, and cash-conversion cycle analysis
-
-## Scope Note & Research Link
-
-This project was completed outside my final registered exam list after a mid-year curriculum switch. It reflects the same human-vs-AI comparative evaluation mindset developed further in my [MSc thesis](/projects/return_disposition_genai/).
+<p class="meta">University of Rome “Tor Vergata” · 2025</p>
+<p class="lead">A comparison of two readings of Brunello Cucinelli’s accounts for 2020–2023.</p>
+<p>In a two-person project, we compared manual analysis with an AI-assisted reading of the same financial statements. Our seven-sheet Excel model linked balance sheets and income statements to cash flow, valuation ratios and the cash conversion cycle. We used those calculations as a common basis for the comparison.</p>

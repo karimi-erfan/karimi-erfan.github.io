@@ -1,47 +1,34 @@
 ---
-layout: page
+layout: scholar
+title: "Research"
 permalink: /research/
-title: research
-description: MSc experimental thesis, working paper in preparation, and reproducible evaluation artifacts.
-nav: true
-nav_order: 2
 ---
 
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>
-
-## Key Empirical Figures (N = 340 Main Evaluation Set)
-
-<div class="row mt-3">
-  <div class="col-sm-12 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/fig1_kappa_bootstrap_ci.svg" title="Cohen's kappa with 95% bootstrap confidence intervals" class="img-fluid rounded z-depth-1" zoomable=true %}
-  </div>
-</div>
-<div class="caption">
-  Figure 1. Inter-rater and classifier reliability on the blind-coded evaluation set (N = 340; 2,000 bootstrap resamples). Zero-shot LLM reliability (κ = 0.79 [0.69, 0.88]) overlapped human inter-coder agreement (κ = 0.69 [0.58, 0.79]) and outperformed legacy keyword NLP (κ = 0.48 [0.32, 0.62]; McNemar χ² = 5.63, p = 0.018).
-</div>
-
-<div class="row mt-3">
-  <div class="col-sm-12 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/fig2_error_asymmetry_pdv.svg" title="Error asymmetry and weighted error cost sensitivity" class="img-fluid rounded z-depth-1" zoomable=true %}
-  </div>
-</div>
-<div class="caption">
-  Figure 2. Asymmetric error profile (exact 95% Clopper–Pearson CIs) and weighted error cost across cost ratios r = 0 to 10. GenAI missed 0/36 damaged items (exact 95% upper bound: 9.7%) compared with 18/36 (50.0%) for legacy keyword NLP (Fisher's exact p = 4.38 × 10⁻⁷; exact paired binomial p = 7.63 × 10⁻⁶).
-</div>
-
-## Artifacts & Verified Sources
-
-- **Code & Data:** [Replication repository (MIT License)](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) &middot; [Interactive Google Colab notebook](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb) &middot; [GitHub Actions CI test suite](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions)
-- **Protocol & Citation:** [Verbatim system prompt](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/prompts/system_prompt.txt) &middot; [Blind coding guideline & HITL tables](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/docs/annotation_guideline.md) &middot; [`CITATION.cff`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff) &middot; [MIT License](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/LICENSE)
-- **Primary Source Data & Benchmarks:** [Women's E-Commerce Clothing Reviews (Kaggle; Nicapotato, 2018)](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews) &middot; [Optoro (Blue Yonder)](https://blueyonder.com/optoro)
-- **Supervision & Institution:** [Prof. Corrado Cerruti — Faculty Page](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado) ([ORCID](https://orcid.org/0000-0002-7751-4101)) &middot; [MSc Business Administration, Tor Vergata](https://economia.uniroma2.it/master-science/ba)
-
-## Status Note & Scope Boundaries
-
-No peer-reviewed journal articles have been published yet; a manuscript derived from the MSc thesis is currently in preparation. Observing 0/36 missed-damage errors yields an exact 95% Clopper–Pearson upper bound of 9.7%, so operational deployment requires phased Human-in-the-Loop auditing rather than unmonitored automation. See the [thesis project page](/projects/return_disposition_genai/) for the full summary table.
+<article>
+<div class="label">Research · MSc thesis · 2026</div>
+<h1>Can a customer review flag damage before inspection?</h1>
+<p class="lead">A phrase like “holes in the fabric” can describe a defect or a design feature. I tested whether a language model could tell the difference more reliably than keyword rules.</p>
+<p class="links"><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">Full thesis · 108 pages ↓</a><a href="/assets/pdf/Erfan_Karimi_Thesis_Summary.pdf">Two-page summary ↓</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai">Code and data</a></p>
+<h2>What I tested</h2>
+<p>I used <a href="https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews">23,486 apparel reviews</a> as a source of examples. They served as a proxy for return comments. I sampled more low-rated and non-recommended reviews to find descriptions of physical condition.</p>
+<p>Two independent human coders calibrated the rules on 20 reviews. They then classified 340 other reviews without seeing star ratings. They resolved 19 disagreements by discussion. I used their consensus labels to compare a zero-shot language model with a keyword baseline.</p>
+<h2>Screening and severity</h2>
+<table aria-label="Results against human consensus on 340 reviews">
+<thead><tr><th>Measure</th><th>Language model</th><th>Keyword rules</th></tr></thead>
+<tbody><tr><td>Missed-damage errors</td><td>0 / 36</td><td>18 / 36</td></tr>
+<tr><td>False alarms</td><td>11 / 304</td><td>12 / 304</td></tr>
+<tr><td>Three-class accuracy</td><td>95.29%</td><td>90.59%</td></tr>
+<tr><td>Cohen’s κ</td><td>0.79</td><td>0.48</td></tr></tbody></table>
+<p class="meta">Reference standard: human consensus on the text. The dataset contains no warehouse inspections.</p>
+<p>The model flagged 47 reviews for inspection. It assigned the wrong severity to five of the 36 damage cases. That matters for the choice between repair and disposal, even when the item reaches the right inspection queue.</p>
+<details><summary>Agreement, uncertainty and paired comparisons</summary>
+<p>Before discussion, agreement between the two human coders was κ = 0.69. Model agreement with each coder was 0.62 and 0.75. The paired McNemar test compared overall accuracy (p = 0.018).</p>
+<p>The exact 95% interval for the model’s missed-damage rate was 0–9.7%. The public dataset may have appeared in model pre-training. A field test would need fresh return comments paired with inspection records.</p>
+</details>
+<h2>What happens after an override?</h2>
+<p>I proposed that staff check flagged items and audit a sample cleared for resale. My next question is who can change a screening rule when the same error recurs. I would compare how staff handle overrides in firms with their own systems and in firms that use an outside vendor.</p>
+<h2>Citation</h2>
+<p>Karimi, E. (2026). <em>Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP</em>. MSc thesis, University of Rome “Tor Vergata”, School of Economics. Supervisor: Prof. Corrado Cerruti.</p>
+<p class="meta">A manuscript based on the thesis is in preparation.</p>
+<p class="links"><a href="/assets/karimi2026.bib">BibTeX ↓</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff">Citation file</a><a href="/repositories/">Reproduce the results →</a></p>
+</article>

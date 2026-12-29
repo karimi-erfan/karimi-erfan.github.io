@@ -1,12 +1,10 @@
 cv:
   name: Erfan Karimi
-  label: "Empirical Management Researcher (MSc Business Administration, 110/110)"
+  label: "Management research"
   email: erfan.karimi.research@gmail.com
   website: https://karimi-erfan.github.io
   summary: >
-    Empirical management researcher (MSc Business Administration, University of Rome "Tor Vergata", 110/110)
-    studying applied generative AI, unstructured text analytics, and cost-sensitive decision models across
-    operations, marketing, and circular supply chains, with Python benchmarking and non-parametric inference.
+    I study how firms use customer feedback and when staff should check AI recommendations.
 
   address:
     city: Rome
@@ -27,7 +25,7 @@ cv:
         studyType: MSc
         start_date: 2023-09
         end_date: 2026-10
-        score: "110/110 (Weighted Exam GPA: 28.21/30; 120 ECTS)"
+        score: "110/110 (Maximum Grade) · 120 ECTS"
         highlights:
           - "100% English-taught and defended."
           - "Experimental Thesis: [Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP](/projects/return_disposition_genai/) (Supervisor: [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado), [ORCID](https://orcid.org/0000-0002-7751-4101))."
@@ -47,7 +45,7 @@ cv:
 
     Research & Working Papers:
       - bullet: "**Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP** (2025–Oct 2026) — Experimental MSc Thesis, [University of Rome \"Tor Vergata\"](https://economia.uniroma2.it/master-science/ba) (Supervisor: [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado)). Working paper in preparation. [Replication repository](https://github.com/karimi-erfan/ecommerce-return-disposition-genai) | [Google Colab walkthrough](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)."
-      - bullet: "Benchmarked stateless zero-shot LLM classification (OpenAI GPT-6 Luna) against blind two-coder human annotation and legacy keyword NLP across 23,486 e-commerce apparel reviews (360 annotated into Resellable, Minor Damage, and Severe Damage)."
+      - bullet: "Used 20 reviews for calibration and 340 for evaluation from a corpus of 23,486 apparel reviews."
       - bullet: "Zero-shot LLM reliability (κ = 0.79, 95% bootstrap CI [0.69, 0.88]) was comparable to human inter-coder agreement (κ = 0.69 [0.58, 0.79]; overlapping CIs) and outperformed legacy NLP (κ = 0.48 [0.32, 0.62]; McNemar p = 0.018), with 0/36 vs. 18/36 missed-damage errors (exact 95% upper bound 9.7%)."
       - bullet: "Built the Predictive Disposition Value (PDV) cost-sensitive model (≥ $13.25/item avoidable repeat-return cost floor under Optoro benchmarks) and proposed a phased Human-in-the-Loop (HITL) Digital Andon Cord workflow for European SMEs."
 
@@ -124,10 +122,10 @@ cv:
         summary: "Three team reports in SAP S/4HANA ERPsim (Importer, Logistics, Manufacturing) with BPMN modeling and Excel ERP analytics (extracurricular, Pass)."
 
     Awards:
-      - title: Maximum Final Degree Grade (110/110)
+      - title: 110/110 (Maximum Grade)
         date: "2026"
         awarder: University of Rome "Tor Vergata"
-        summary: "MSc in Business Administration (Weighted Exam GPA: 28.21/30)."
+        summary: "MSc in Business Administration."
 
       - title: Course Distinctions (30/30 cum laude)
         date: "2024"
@@ -185,4 +183,4 @@ cv:
     References:
       - name: Academic References
         icon: fa-solid fa-user-tie
-        reference: "Available upon request (including MSc thesis supervisor [Prof. Corrado Cerruti](https://economia.uniroma2.it/dmd/faculty/75/cerruti-corrado), [ORCID](https://orcid.org/0000-0002-7751-4101), University of Rome \"Tor Vergata\", School of Economics)."
+        reference: "Academic references available on request."
