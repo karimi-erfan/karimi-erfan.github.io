@@ -7,22 +7,29 @@ permalink: /
 <section class="intro">
 <img width="460" height="460" src="/assets/img/prof_pic.jpg" alt="Erfan Karimi">
 <div>
-<div class="label">Management research · Rome</div>
+<div class="label">Information systems &amp; operations</div>
 <h1>Erfan Karimi</h1>
-<p class="lead">I study how firms use customer feedback to make decisions, and when people should check an AI recommendation.</p>
-<p>My MSc research at the University of Rome “Tor Vergata” tested whether a language model could spot signs of damage in clothing reviews. I now want to understand what happens when staff disagree with a model’s advice.</p>
-<p class="links"><a href="/assets/pdf/Erfan_Karimi_CV.pdf">Academic CV ↓</a><a href="mailto:erfan.karimi.research@gmail.com">Email</a><a href="https://orcid.org/0009-0009-6802-087X" rel="me">ORCID</a><a href="https://github.com/karimi-erfan" rel="me">GitHub</a></p>
+<p class="lead">I study how firms decide which tasks to give AI and when to rely on staff judgement.</p>
+<p>In my MSc thesis, I studied online returns. I tested whether a language model could use a customer’s own words to help staff decide which items need inspection.</p>
+<p>I hold an MSc in Business Administration from the University of Rome “Tor Vergata” and a BSc in the same field from the University of Tehran.</p>
+<p class="links"><a href="/assets/pdf/Erfan_Karimi_CV.pdf">CV (PDF)</a><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">Thesis (PDF)</a><a href="mailto:erfan.karimi.research@gmail.com">Email</a><a href="https://orcid.org/0009-0009-6802-087X" rel="me">ORCID</a><a href="https://github.com/karimi-erfan" rel="me">GitHub</a></p>
 </div></section>
 <section class="study">
 <div>
 <div class="label">MSc thesis · 2026</div>
-<h2>Which returns need a closer look?</h2>
-<p>Two human coders identified 36 reviews that described damage. The language model flagged all 36, but also flagged 11 reviews the coders judged resellable. That trade-off shaped my proposal for human review.</p>
-<p class="links"><a href="/research/">Study and results →</a><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">Thesis PDF ↓</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai">Replication code</a></p>
+<h2>Screening e-commerce returns for damage</h2>
+<p>I used clothing reviews as a proxy for return comments. Two independent human coders read 340 reviews and agreed on 36 cases of damage after discussion. The language model flagged all 36 and raised 11 false alarms. Keyword rules missed 18 cases.</p>
+<p>The model still misjudged the severity of damage in five cases. I proposed that staff inspect flagged items before deciding whether to repair or discard them.</p>
+<p class="links"><a href="/research/">Methods and results</a><a href="/assets/pdf/Erfan_Karimi_Thesis_Summary.pdf">Summary (PDF)</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai">Replication code</a></p>
 </div>
-<figure class="chart">
-<b>Missed damage</b>
-<div class="bar">Language model <strong>0 / 36</strong></div><div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="bar">Keyword rules <strong>18 / 36</strong></div><div class="dots" aria-hidden="true"><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i class="missed"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<figcaption>Each circle represents one damage case. Filled circles show cases the method missed.</figcaption>
-</figure></section>
+<div class="next">
+<div class="label">Next research question</div>
+<h2>What happens after an override?</h2>
+<p>A returns clerk can correct a decision for one customer. Can they prevent the same error tomorrow?</p>
+<p>I would compare how teams report recurring errors and revise screening rules when they run their own software and when they rely on a vendor.</p>
+</div></section>
+<section class="background">
+<h2>Teaching and applied work</h2>
+<p>At the University of Tehran, I led exercise sessions in Management Information Systems and Operations Research. I also co-founded Amootech, an education company, where I tested pricing and content formats.</p>
+<p>My graduate projects include a <a href="/projects/brunello_cucinelli_ai_finance/">comparison of human and AI financial analysis</a> and a <a href="/projects/trenitalia_regionale/">survey of 102 people on regional rail travel</a>.</p>
+</section>

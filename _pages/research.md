@@ -8,7 +8,7 @@ permalink: /research/
 <div class="label">Research · MSc thesis · 2026</div>
 <h1>Can a customer review flag damage before inspection?</h1>
 <p class="lead">A phrase like “holes in the fabric” can describe a defect or a design feature. I tested whether a language model could tell the difference more reliably than keyword rules.</p>
-<p class="links"><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">Full thesis · 108 pages ↓</a><a href="/assets/pdf/Erfan_Karimi_Thesis_Summary.pdf">Two-page summary ↓</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai">Code and data</a></p>
+<p class="links"><a href="https://raw.githubusercontent.com/karimi-erfan/ecommerce-return-disposition-genai/main/docs/Erfan-Karimi-MSc-Thesis.pdf">Full thesis · 108 pages</a><a href="/assets/pdf/Erfan_Karimi_Thesis_Summary.pdf">Two-page summary</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai">Code and data</a></p>
 <h2>What I tested</h2>
 <p>I used <a href="https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews">23,486 apparel reviews</a> as a source of examples. They served as a proxy for return comments. I sampled more low-rated and non-recommended reviews to find descriptions of physical condition.</p>
 <p>Two independent human coders calibrated the rules on 20 reviews. They then classified 340 other reviews without seeing star ratings. They resolved 19 disagreements by discussion. I used their consensus labels to compare a zero-shot language model with a keyword baseline.</p>
@@ -30,5 +30,5 @@ permalink: /research/
 <h2>Citation</h2>
 <p>Karimi, E. (2026). <em>Predicting E-Commerce Return Disposition from Customer Reviews: A Comparative Evaluation of Generative AI, Human Annotation, and Legacy NLP</em>. MSc thesis, University of Rome “Tor Vergata”, School of Economics. Supervisor: Prof. Corrado Cerruti.</p>
 <p class="meta">A manuscript based on the thesis is in preparation.</p>
-<p class="links"><a href="/assets/karimi2026.bib">BibTeX ↓</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff">Citation file</a><a href="/repositories/">Reproduce the results →</a></p>
+<p class="links"><a href="/assets/karimi2026.bib">BibTeX</a><a href="https://github.com/karimi-erfan/ecommerce-return-disposition-genai/blob/main/CITATION.cff">Citation file</a><a href="/repositories/">Reproduce the results</a></p>
 </article>
