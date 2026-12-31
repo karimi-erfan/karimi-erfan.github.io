@@ -30,7 +30,7 @@ permalink: /
 </div></section>
 <section class="background">
 <h2>Peer tutoring and applied work</h2>
-<p>I organised study sessions for classmates at the University of Tehran and the University of Rome “Tor Vergata”. We worked through problems in Operations Research 2 in Tehran and reviewed concepts from Business Analytics in Rome.</p>
-<p>I co-founded Amootech, an education company, where I tested pricing and content formats. In 2025, I independently mapped markets and identified target companies for exploratory discussions with US business brokers.</p>
+<p>I led independent academic tutorials across my BSc and MSc coursework at the University of Tehran and the University of Rome “Tor Vergata”, including Operations Research 2 and Business Analytics.</p>
+<p>I co-founded Amootech, an education company, where I tested pricing and content formats. In 2025, I built an independent Python-based screening pipeline for US business brokers, processing over 100,000 business records and using AI-assisted website analysis to identify acquisition targets and personalise outreach.</p>
 <p>My graduate projects include a <a href="/projects/brunello_cucinelli_ai_finance/">comparison of human and AI financial analysis</a> and a <a href="/projects/trenitalia_regionale/">survey of 102 people on regional rail travel</a>.</p>
 </section>

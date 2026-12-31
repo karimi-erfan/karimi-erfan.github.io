@@ -50,9 +50,9 @@ cv:
       - bullet: "Built the Predictive Disposition Value (PDV) cost-sensitive model (≥ $13.25/item avoidable repeat-return cost floor under Optoro benchmarks) and proposed a phased Human-in-the-Loop (HITL) Digital Andon Cord workflow for European SMEs."
 
     Independent Projects:
-      - name: Independent Market Research and Business Development
+      - name: Independent Market Research & Analytics
         date: "2025"
-        summary: "Mapped markets and identified target companies. Contacted US business brokers on LinkedIn, held exploratory meetings and prepared proposals."
+        summary: "Built a Python-based screening pipeline for US business brokers, processing over 100,000 business records and using AI-assisted website analysis to identify acquisition targets and personalise outreach."
 
     Previous professional experience:
       - company: Investment Courses (UK Financial Education)
@@ -75,20 +75,20 @@ cv:
 
     Teaching & Peer Tutoring Experience:
       - company: University of Rome "Tor Vergata"
-        position: Peer Tutor (Student-led Study and Review Sessions)
+        position: Academic Peer Tutor
         location: Rome, Italy
         start_date: 2023-09
         end_date: 2026-10
         highlights:
-          - "Organised review sessions and explained concepts to classmates in Business Analytics and Economic Choice Modelling."
+          - "Led independent academic tutorials across MSc coursework, including Business Analytics and Economic Choice Modelling, with an emphasis on applied problem-solving."
 
       - company: University of Tehran
-        position: Peer Tutor (Student-led Study and Review Sessions)
+        position: Academic Peer Tutor
         location: Tehran, Iran
         start_date: 2018-09
         end_date: 2022-08
         highlights:
-          - "Led classmates through practice problems in Management Information Systems and Operations Research 2."
+          - "Led academic tutorials across the BSc curriculum, including Management Information Systems and Operations Research 2."
 
     Projects:
       - name: E-Commerce Return Disposition Replication Package (v1.3.0)
