@@ -29,7 +29,8 @@ permalink: /
 <p>I would compare how teams report recurring errors and revise screening rules when they run their own software and when they rely on a vendor.</p>
 </div></section>
 <section class="background">
-<h2>Teaching and applied work</h2>
-<p>At the University of Tehran, I led exercise sessions in Management Information Systems and Operations Research. I also co-founded Amootech, an education company, where I tested pricing and content formats.</p>
+<h2>Peer tutoring and applied work</h2>
+<p>I organised study sessions for classmates at the University of Tehran and the University of Rome “Tor Vergata”. We worked through problems in Operations Research 2 in Tehran and reviewed concepts from Business Analytics in Rome.</p>
+<p>I co-founded Amootech, an education company, where I tested pricing and content formats. In 2025, I independently mapped markets and identified target companies for exploratory discussions with US business brokers.</p>
 <p>My graduate projects include a <a href="/projects/brunello_cucinelli_ai_finance/">comparison of human and AI financial analysis</a> and a <a href="/projects/trenitalia_regionale/">survey of 102 people on regional rail travel</a>.</p>
 </section>

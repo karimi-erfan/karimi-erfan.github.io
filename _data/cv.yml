@@ -38,9 +38,9 @@ cv:
         studyType: BSc
         start_date: 2018-09
         end_date: 2022-08
-        score: "17.62/20 (Final 6 semesters: 18.85–19.00/20; 138 credits)"
+        score: "17.62/20 (138 credits)"
         highlights:
-          - "Faculty average: 16.21/20. Full-tuition state scholarship (top 3% of 570,103 national entrance exam candidates)."
+          - "Full-tuition state scholarship (top 3% of 570,103 national entrance exam candidates)."
           - "Selected Coursework: Management Information Systems (20/20), System Analysis & Design (20/20), Marketing & Market Management (20/20), Financial Management 2 (20/20), Operations Research 2 (19/20), Statistics & Probability 1 (19/20), Research Methods in Management (19/20)."
 
     Research & Working Papers:
@@ -49,16 +49,12 @@ cv:
       - bullet: "Zero-shot LLM reliability (κ = 0.79, 95% bootstrap CI [0.69, 0.88]) was comparable to human inter-coder agreement (κ = 0.69 [0.58, 0.79]; overlapping CIs) and outperformed legacy NLP (κ = 0.48 [0.32, 0.62]; McNemar p = 0.018), with 0/36 vs. 18/36 missed-damage errors (exact 95% upper bound 9.7%)."
       - bullet: "Built the Predictive Disposition Value (PDV) cost-sensitive model (≥ $13.25/item avoidable repeat-return cost floor under Optoro benchmarks) and proposed a phased Human-in-the-Loop (HITL) Digital Andon Cord workflow for European SMEs."
 
-    Previous experience:
-      - company: US Business Brokerage Clients
-        position: Data & AI Analyst (Completed freelance projects)
-        location: Remote
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - "Built Python web-scraping, entity-deduplication, and enrichment pipelines across 100,000+ US SME records (dental >$2M revenue, 10+ staff; HVAC >$1M)."
-          - "Applied AI-assisted text classification and financial/headcount screening rules to filter unstructured business records into validated acquisition-target databases."
+    Independent Projects:
+      - name: Independent Market Research and Business Development
+        date: "2025"
+        summary: "Mapped markets and identified target companies. Contacted US business brokers on LinkedIn, held exploratory meetings and prepared proposals."
 
+    Previous professional experience:
       - company: Investment Courses (UK Financial Education)
         position: Marketing Manager
         location: Remote
@@ -77,13 +73,22 @@ cv:
           - "Co-founded an EdTech SME; directed digital growth strategy, SEO, pricing experiments, and cross-functional marketing and production teams across product and sales operations."
           - "Scaled audience reach from 0 to 300,000+ Instagram followers and expanded organic web traffic through behavioral segmentation, iterative A/B testing, and conversion-funnel analytics."
 
-      - company: University of Tehran
-        position: Teaching Assistant (Exercise Sessions)
-        location: Tehran, Iran
-        start_date: 2020
-        end_date: 2022
+    Teaching & Peer Tutoring Experience:
+      - company: University of Rome "Tor Vergata"
+        position: Peer Tutor (Student-led Study and Review Sessions)
+        location: Rome, Italy
+        start_date: 2023-09
+        end_date: 2026-10
         highlights:
-          - "Led undergraduate exercise sessions in Management Information Systems (20/20) and Operations Research (19/20) and guided students on analytical models and exam problem sets."
+          - "Organised review sessions and explained concepts to classmates in Business Analytics and Economic Choice Modelling."
+
+      - company: University of Tehran
+        position: Peer Tutor (Student-led Study and Review Sessions)
+        location: Tehran, Iran
+        start_date: 2018-09
+        end_date: 2022-08
+        highlights:
+          - "Led classmates through practice problems in Management Information Systems and Operations Research 2."
 
     Projects:
       - name: E-Commerce Return Disposition Replication Package (v1.3.0)
